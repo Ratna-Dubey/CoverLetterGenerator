@@ -1,0 +1,99 @@
+/* Light and Dark Mode */
+.light-mode {
+    background-color: #f3f3f3;
+    color: #333;
+}
+
+.dark-mode {
+    background-color: #222;
+    color: #fff;
+}
+
+/* Responsive Container */
+.container {
+    width: 90%;  /* Takes 90% of the screen */
+    max-width: 600px;  /* Limits max width */
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 20px;
+}
+
+/* Output Header */
+#output h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+/* Responsive Inputs */
+.input {
+    width: 100%;  
+    max-width: 96%;  
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Buttons */
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;  
+    gap: 10px;
+}
+
+.btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    flex: 1; 
+    min-width: 120px;
+}
+
+#coverLetterText {
+    white-space: pre-line; /* Preserve new lines */
+}
+
+
+/* Dark Mode Styles */
+.dark-mode .container {
+    background: #333;
+}
+
+.dark-mode .input {
+    background: #555;
+    color: white;
+    border: 1px solid #444;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .btn-group {
+        flex-direction: column;  
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
